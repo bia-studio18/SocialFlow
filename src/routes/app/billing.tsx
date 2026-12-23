@@ -16,10 +16,10 @@ export const Route = createFileRoute("/app/billing")({ component: BillingPage })
 
 /** Edit these to your real payment details before you publish. */
 const PAY_INSTRUCTIONS = {
-  jazzCash: "03XX-XXXXXXX",
-  bankName: "Your bank",
-  accountTitle: "Your name / studio",
-  accountNumber: "XXXX-XXXXXXX",
+  jazzCash: "03099634059",
+  bankName: "Jazzcash",
+  accountTitle: "TASBEEHA SHAH ZAIB",
+  accountNumber: "03099634059",
   note: "Send the exact amount. Put your account email in the transfer note.",
 };
 
