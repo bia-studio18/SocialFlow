@@ -1475,8 +1475,14 @@ export async function requestPlanFor(
       ${"Waiting for a signed payment webhook. The plan does not change until payment succeeds."}
     )
   `;
-  return {
+    return {
     status: "awaiting_provider" as const,
+    paymentId: id,
+    userId,
+    plan: input.plan,
+    amount,
+    currency,
+    interval,
     message: `${PLANS[input.plan].name} stays unpaid until a verified webhook confirms ${currency} ${amount}.`,
   };
 }
